@@ -1588,7 +1588,7 @@ app.get('/job/:slug', (req, res) => {
     <form method="POST" action="/go" style="margin-top:24px">
       <input type="hidden" name="id" value="${job.id}"/>
       <input type="hidden" name="t" value="${token}"/>
-      <button class="btn btn-primary" type="submit">Apply Now / View Source</button>
+      <button class="btn btn-primary" type="submit">Apply Now</button>
     </form>
   </article>`;
 
@@ -1720,4 +1720,5 @@ app.listen(PORT, () => {
   console.log(`📈 Total Jobs:   ${getCachedCount().toLocaleString()}`);
   console.log('='.repeat(60) + '\n');
 });
+
 
